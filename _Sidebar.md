@@ -2,7 +2,7 @@
  - [Submit Issues](https://github.com/KAMONOHASHI/kamonohashi/wiki/Submitting-Bugs-and-Suggestions)
  - [Fork & PR](https://github.com/KAMONOHASHI/kamonohashi/wiki/Fork-and-PR)
  - [Feedback Channels]()
- - [Code Guideline]()
+ - [Code Guideline](https://github.com/KAMONOHASHI/kamonohashi/wiki/Code-Guideline)
 
 **Project Management**
  - [Roadmap]()
