@@ -1,6 +1,5 @@
 **Contributing to KAMONOHASHI**
- - [流れ]()
- - [Issues]()
+ - [Submit Issues]()
  - [Fork & PR]()
  - [Feedback Channels]()
  - [Code Guideline]()
