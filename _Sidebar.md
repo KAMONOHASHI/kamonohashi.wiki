@@ -1,6 +1,6 @@
 **Contributing to KAMONOHASHI**
  - [Submit Issues](https://github.com/KAMONOHASHI/kamonohashi/wiki/Submitting-Bugs-and-Suggestions)
- - [Fork & PR]()
+ - [Fork & PR](https://github.com/KAMONOHASHI/kamonohashi/wiki/Fork-and-PR)
  - [Feedback Channels]()
  - [Code Guideline]()
 
