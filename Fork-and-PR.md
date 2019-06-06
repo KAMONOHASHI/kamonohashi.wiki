@@ -53,9 +53,8 @@
 6. ローカルのブランチをもとに戻す
    - `git checkout master`
 
-### (メモ)レビュアー側でPull requestを修正する方法
+### レビュアー側でPull requestを修正する方法
 Pull requestを出す人が、"Allow edits from maintainers"のチェックボックスを有効にしている場合、レビュアー側でコードの修正が出来る。  
-参考: https://www.ncaq.net/2017/10/16/  
   
 例えば"testUser"の"fix_window_title"ブランチを編集する場合  
 
