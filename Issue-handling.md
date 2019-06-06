@@ -13,3 +13,4 @@
 
 ## issueの管理
 [Workload](https://github.com/KAMONOHASHI/kamonohashi/projects/2)にて管理しています。
+

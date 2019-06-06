@@ -60,7 +60,7 @@ Pull requestを出す人が、"Allow edits from maintainers"のチェックボ�
 例えば"testUser"の"fix_window_title"ブランチを編集する場合  
 
 1. 該当Pull requestを出した人のリポジトリをリモートリポジトリとして登録する。
-   - `git remote add testUser https://github.com/testUser/PrivatePlatypus.git`
+   - `git remote add testUser https://github.com/testUser/kamonohashi.git`
 2. branchを取得
    - `git fetch -p --all`
 3. pull requestが出されたブランチをcheckout
