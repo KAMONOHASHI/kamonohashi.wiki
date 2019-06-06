@@ -8,7 +8,7 @@
  - [Roadmap](https://github.com/KAMONOHASHI/kamonohashi/projects/1)
  - [開発プロセス](https://github.com/KAMONOHASHI/kamonohashi/wiki/Dev-Process)
  - [Issue Handling](https://github.com/KAMONOHASHI/kamonohashi/wiki/Issue-handling)
- - [Release Process](https://github.com/KAMONOHASHI/kamonohashi/projects/1)
+ - [Release Process](https://github.com/KAMONOHASHI/kamonohashi/wiki/Release-Process)
 
 **Documentation**
  - [About KAMONOHASHI](https://kamonohashi.ai)
