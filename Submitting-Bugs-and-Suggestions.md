@@ -1,7 +1,7 @@
 不具合報告や機能要望がある場合は[Issue](https://github.com/KAMONOHASHI/kamonohashi/issues)を投稿してください。
 
 ### Issue を投稿する前に
-既に同じ不具合報告・要望が提出されていないか確認してください。
+[Issue](https://github.com/KAMONOHASHI/kamonohashi/issues)や [Known Issues](https://github.com/KAMONOHASHI/kamonohashi/wiki/known-issues)を見て既に同じ不具合報告・要望が提出されていないか確認してください。
 同様のIssueを見つけた場合は、新たにIssueを出す代わりに
 関連するIssueにコメントをするなどして反応してください。
 
