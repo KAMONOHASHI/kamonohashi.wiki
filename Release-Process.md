@@ -1,9 +1,9 @@
-リリース時にどのようにブランチとタグの運用を説明します。
-**以下は例です**
+リリース時のブランチとタグの運用を説明します。
 
-1. リリースブランチを作成します: `release/1.10`.
-2. VS Code is functionally and smoke tested with a build from that branch.
-3. Any critical issues should have fixed delivered to both `master` and `release/1.10` and properly verified with step 2.
-4. 致命的なIssueがない場合、リリースタグ`1.10.0` が作られます。
-5. `1.10.0`タグによってKAMONOHASHIがリリースされます
-6. `release / 1.10`ブランチのコミットで、それ以降のリカバリビルドは パッチバージョンは` 1.10.1`、 `1.10.2`などとなります。
+1. イテレーションの最終週にリリースブランチを作成します: `release/1.1`.
+2. 致命的なIssueは `master`ブランチと` release / 1.1`ブランチの両方で解決されていることを確認します。
+3. 致命的なIssueがない場合、リリースタグ`1.1.0` を作ります。
+4. `1.1.0`タグによってKAMONOHASHIがプレリリースされます。
+5. プレリリース後、検証環境にデプロイし、手動テストします。
+6. `release / 1.1`ブランチに対するそれ以降のコミットのパッチバージョンは` 1.1.1`、 `1.1.2`などとなります。
+
