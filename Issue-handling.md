@@ -46,5 +46,5 @@
 
 KAMONOHASHI/kamonohashiの開発状況については[Milestones](https://github.com/KAMONOHASHI/kamonohashi/milestones)で管理します。
 
-KAMONOHASHI全体に関する進捗状況は[Workload](https://github.com/KAMONOHASHI/kamonohashi/projects/2)にて管理します。
+KAMONOHASHI全体に関する進捗状況は[Projects](https://github.com/KAMONOHASHI/kamonohashi/projects)にて管理します。
 
