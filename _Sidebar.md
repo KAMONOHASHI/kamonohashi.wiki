@@ -12,7 +12,7 @@
 
 **Documentation**
  - [About KAMONOHASHI](https://kamonohashi.ai)
- - [Installation](https://kamonohashi.ai/docs/install-and-setup)
+ - [Installation](https://kamonohashi.ai/docs/install-and-update)
  - [Document Repository](https://github.com/KAMONOHASHI/website)
 
 
