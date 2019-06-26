@@ -37,7 +37,7 @@
 ### レビュー方法
 1. 開発に用いているリポジトリのディレクトリに移動する。  
    - `cd kamonohashi`
-2. 本流のリポジトリ(KAMONOHASHI/kamonohashi、現状はhama1080/PrivatePlatypus)の、リモートリポジトリとしての登録がまだであれば、登録する。
+2. 本流のリポジトリ(KAMONOHASHI/kamonohashi)の、リモートリポジトリとしての登録がまだであれば、登録する。
    - `git remote add upstream https://github.com/KAMONOHASHI/kamonohashi`
 
 3. 該当Pull requestのページを開き、Pull request番号を確認する。
