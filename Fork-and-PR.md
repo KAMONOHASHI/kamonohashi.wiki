@@ -48,7 +48,7 @@
    - `git checkout FETCH_HEAD`
    - ※FETCH_HEADはmasterブランチに対するPull requestの場合、masterブランチの最新状態に対して新たな変更が加えられたもの。0.9ブランチに対するPull requestの場合、0.9ブランチの最新状態に対して新たな変更が加えられたものとなる。
 5. 動作が適切かや、コードが不明瞭でないかなどをレビューする
-   - 問題なければApproveコメントをつけてレビューを完了する。
+   - 問題なければApproveコメントをつけてレビューを完了する。`close #<issue num>`とマージ時のコメントに書いて関連issueをクローズする
    - 受け入れがたいものであれば、Request changesコメントをつけてレビューを完了する。
 6. ローカルのブランチをもとに戻す
    - `git checkout master`
