@@ -15,8 +15,10 @@
 |:-----------|:------------|:------------|
 | kind |  | チケットの種類。基本的には必ず一つ付けられる。 |
 | | kind/bug | バグ|
-|  | kind/feature | 機能追加・改善 |
-|  | kind/breaking-change | 見た目に影響するもの |
+|  | kind/feature | 新規機能追加 |
+|  | kind/enhancement | 既存機能の軽微な改修 |
+|  | kind/breaking-change | 互換性を失う重大な変更を伴う仕様変更 |
+|  | kind/design | 見た目に影響するもの |
 |  | kind/refactoring | 機能にも見た目にも影響しないもの |
 |  | kind/docmentation | ドキュメント |
 | area |  | 関係するコンポーネント |
