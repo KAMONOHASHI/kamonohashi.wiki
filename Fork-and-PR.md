@@ -4,19 +4,19 @@
 - KAMONOHAHI team
 
 ### Fork and Development
-1. 【Contributors】KAMONOHASHI/kamonohashiのGitHubリポジトリを開く
-2. 【Contributors】GitHub画面右上のForkボタンを押してForkし、{{your GitHub account}}/kamonohashiのようなリポジトリを作る
-3. 【Contributors】{{your GitHub account}}/kamonohashiをローカルにcloneする
+1. 【Contributors】KAMONOHASHI/websiteのGitHubリポジトリを開く
+2. 【Contributors】GitHub画面右上のForkボタンを押してForkし、{{your GitHub account}}/websiteのようなリポジトリを作る
+3. 【Contributors】{{your GitHub account}}/websiteをローカルにcloneする
 4. 【Contributors】ブランチを切る(新機能開発ならfeature_~、バグ修正ならfix_~とか。#~といったIssue番号を含めると、Pull Request番号との区別がつきにくくなるため非推奨)  
    - `git checkout -b "fix_pulldown"`
 
 5. 【Contributors】作成したブランチに対してコミットする
    - コミットメッセージにGitHubのIssue番号を"#130 "といった形で付与しておくと、Issueと自動で結びつく
 
-6. 【Contributors】作成したブランチを{{your GitHub account}}/kamonohashiにpushする
+6. 【Contributors】作成したブランチを{{your GitHub account}}/websiteにpushする
    - `git push origin "fix_pulldown"`
 
-7. 【Contributors】作成したブランチをKAMONOHASHI/kamonohashiにPull requestを送る
+7. 【Contributors】作成したブランチをKAMONOHASHI/websiteにPull requestを送る
    - コミットが1つの場合、コミット名が自動的にプルリクエストタイトルとなる。しかしコミットにIssue番号が記載されている場合、Pull request番号との区別がつきにくくなるため非推奨
    - どのブランチにPull requestを送るかは、要検討。新機能ならmaster、あるバージョンに対してのバグ修正ならそのブランチ、両方なら両方?
 
@@ -37,8 +37,8 @@
 ### レビュー方法
 1. 開発に用いているリポジトリのディレクトリに移動する。  
    - `cd kamonohashi`
-2. 本流のリポジトリ(KAMONOHASHI/kamonohashi)の、リモートリポジトリとしての登録がまだであれば、登録する。
-   - `git remote add upstream https://github.com/KAMONOHASHI/kamonohashi`
+2. 本流のリポジトリ(KAMONOHASHI/website)の、リモートリポジトリとしての登録がまだであれば、登録する。
+   - `git remote add upstream https://github.com/KAMONOHASHI/website`
 
 3. 該当Pull requestのページを開き、Pull request番号を確認する。
 4. 該当Pull requestをfetchする。例えばPull request番号が132の場合、以下のコマンドでfetchできる(branchコマンドでは出てこないFETCH_HEADブランチが作成される)。
@@ -59,7 +59,7 @@ Pull requestを出す人が、"Allow edits from maintainers"のチェックボ�
 例えば"testUser"の"fix_window_title"ブランチを編集する場合  
 
 1. 該当Pull requestを出した人のリポジトリをリモートリポジトリとして登録する。
-   - `git remote add testUser https://github.com/testUser/kamonohashi.git`
+   - `git remote add testUser https://github.com/testUser/website.git`
 2. branchを取得
    - `git fetch -p --all`
 3. pull requestが出されたブランチをcheckout
