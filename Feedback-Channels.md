@@ -10,7 +10,7 @@ KAMONOHASHIに関する一般的な使い方や質問については、GitHub Is
 kamonohashi-support@jp.nssol.nipponsteel.com
 
 ### Twitter
-KAMONOHASHIに関する最新のお知らせをTwitterの[@Kamonohashi_kqi](https://twitter.com/Kamonohashi_kqi)アカウントから発信しています。
+KAMONOHASHIに関する最新のお知らせはTwitterの[@Kamonohashi_kqi](https://twitter.com/Kamonohashi_kqi)アカウントから発信しています。
 
 ### Website
 マニュアルや問い合わせ先については、KAMONOHASHIの[Website](https://kamonohashi.ai/)をご覧ください。
