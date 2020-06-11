@@ -1,7 +1,6 @@
 **Contributing to KAMONOHASHI**
  - [Submit Issues](https://github.com/KAMONOHASHI/kamonohashi/wiki/Submitting-Bugs-and-Suggestions)
  - [Feedback Channels](https://github.com/KAMONOHASHI/kamonohashi/wiki/Feedback-Channels)
- - [Code Guideline](https://github.com/KAMONOHASHI/kamonohashi/wiki/Code-Guideline)
 
 **Project Management**
  - [Issue Handling](https://github.com/KAMONOHASHI/kamonohashi/wiki/Issue-handling)
