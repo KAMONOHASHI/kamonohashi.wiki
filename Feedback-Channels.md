@@ -13,4 +13,4 @@ kamonohashi-support@jp.nssol.nipponsteel.com
 KAMONOHASHIに関する最新のお知らせはTwitterの[@Kamonohashi_kqi](https://twitter.com/Kamonohashi_kqi)アカウントから発信しています。
 
 ### Website
-マニュアルや問い合わせ先については、KAMONOHASHIの[Website](https://kamonohashi.ai/)をご覧ください。
+マニュアルやサポート情報については、KAMONOHASHIの[Website](https://kamonohashi.ai/)をご覧ください。
