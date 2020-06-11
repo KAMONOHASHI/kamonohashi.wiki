@@ -4,7 +4,6 @@
 
 **Project Management**
  - [Issue Handling](https://github.com/KAMONOHASHI/kamonohashi/wiki/Issue-handling)
- - [Release Process](https://github.com/KAMONOHASHI/kamonohashi/wiki/Release-Process)
 
 **Documentation**
  - [About KAMONOHASHI](https://kamonohashi.ai)
