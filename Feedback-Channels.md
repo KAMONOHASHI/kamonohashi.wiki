@@ -2,7 +2,7 @@ KAMONOHASHI開発チームでは、ユーザの要望に迅速に対応したい
 
 ### GitHub Issues
 [GitHub Issues](https://github.com/KAMONOHASHI/kamonohashi/issues)は不具合の報告や機能要望のやりとりをするために使います。
-Issueの書き方は[Submit Issues](https://github.com/KAMONOHASHI/kamonohashi/wiki/Submitting-Bugs-and-Suggestions)に記載しています。またどのようにIssueを管理するかは[Issue handling]()で述べています。
+Issueの書き方は[Submit Issues](https://github.com/KAMONOHASHI/kamonohashi/wiki/Submitting-Bugs-and-Suggestions)に記載しています。またどのようにIssueを管理するかは[Issue handling](https://github.com/KAMONOHASHI/kamonohashi/wiki/Issue-handling)で述べています。
 
 KAMONOHASHIに関する一般的な使い方や質問については、GitHub IssuesではなくメールやTwitterにてお問い合わせください。
 
